@@ -1,1 +1,1 @@
-<a href="{{ include.youtube-link }}" target="_blank" rel="ugc noopener noreferrer">Watch on YouTube</a>
+{% assign yt_id = include.youtube-link | split: 'youtu.be/' | last | split: 'v=' | last | split: '?' | first | split: '&' | first %}<a href="https://youtu.be/{{ yt_id }}" target="_blank" rel="ugc noopener noreferrer">Watch on YouTube</a>
